@@ -4,10 +4,10 @@
     <selectionStates>
       <SelectionState runConfigName="app">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2025-10-05T10:12:33.115732Z">
+        <DropdownSelection timestamp="2025-10-06T02:33:30.377046Z">
           <Target type="DEFAULT_BOOT">
             <handle>
-              <DeviceId pluginId="PhysicalDevice" identifier="serial=UCEMTGSC6SKJW8LB" />
+              <DeviceId pluginId="LocalEmulator" identifier="path=/Users/mayusmacbook/.android/avd/Pixel_Tablet.avd" />
             </handle>
           </Target>
         </DropdownSelection>

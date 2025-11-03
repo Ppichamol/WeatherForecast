@@ -72,7 +72,8 @@ class WeatherInfoViewModel @Inject constructor(
                         visibility = (currentData.visibility ?: 0)/ 1000,
                         pressureGround = currentData.main?.groundLevel ?: 0,
                         pressureSea = currentData.main?.seaLevel ?: 0,
-                        sunriseRaw = currentData.sys?.sunrise ?: 0L,
+                        sunriseDateTime = currentData.sys?.sunrise ?: 0L,
+                        sunsetDateTime = currentData.sys?.sunset ?: 0L,
                         sunrise = TimeUtil.formatCityLocal(
                             currentData.sys?.sunrise ?: 0L,
                             currentData.timezone ?: 0

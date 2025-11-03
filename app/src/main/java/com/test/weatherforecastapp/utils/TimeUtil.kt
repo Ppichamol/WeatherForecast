@@ -14,7 +14,7 @@ object TimeUtil {
             val outputFormat = SimpleDateFormat("E d MMM", Locale.US)
             outputFormat.format(date ?: Date())
         } catch (e: Exception) {
-            Log.d("DE_BUG_CITY", "error: ${e.message}")
+//            Log.d("DE_BUG_CITY", "error: ${e.message}")
             "-"
         }
     }
@@ -30,7 +30,7 @@ object TimeUtil {
             sdf.timeZone = TimeZone.getTimeZone("UTC")
             return sdf.format(Date(localMillis))
         } catch (e: Exception) {
-            Log.d("DE_BUG_CITY", "error: ${e.message}")
+//            Log.d("DE_BUG_CITY", "error: ${e.message}")
             return ""
         }
     }
