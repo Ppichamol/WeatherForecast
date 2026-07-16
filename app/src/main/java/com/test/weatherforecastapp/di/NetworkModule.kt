@@ -17,7 +17,7 @@ import javax.inject.Singleton
 object NetworkModule {
     @Singleton
     @Provides
-    fun provideRefreshTokenService(): APIService {
+    fun provideApiService(): APIService {
         val converterFactory = GsonConverterFactory.create()
         val okHttpClient = OkHttpClient.Builder().apply {
             addInterceptor(PlatformInterceptor())

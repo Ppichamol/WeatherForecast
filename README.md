@@ -16,6 +16,11 @@ using the OpenWeatherMap API to fetch real-time weather data.
 - Dependency Injection with Hilt
 - Network Layer with Retrofit
 
+# 📸 Screenshots
+| Search Screen | Day Time Screen | Night Time Screen |
+| ------------- | ---------------- | ------------------ |
+| ![Search Screen](screenshots/search_screen.png) | ![Day Time Screen](screenshots/day_time_screen.png) | ![Night Time Screen](screenshots/night_time_screen.png) |
+
 # 🧩 Tech Stack
 | Layer                | Technology                             |
 | -------------------- | -------------------------------------- |

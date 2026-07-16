@@ -19,7 +19,8 @@ data class DisplayHoursDataModel(
     val humidity: Int = 0,
     val wind: Double = 0.0,
     val visibility: Int = 0,
-    val sunriseRaw: Long = 0L,
+    val sunriseDateTime: Long = 0L,
+    val sunsetDateTime: Long = 0L,
     val sunrise: String = "00:00",
     val sunset: String = "00:00",
     val pressureGround: Int = 0,
@@ -27,7 +28,7 @@ data class DisplayHoursDataModel(
 ) {
     fun setTempUnit(
         temp: Double,
-        isCelsius: Boolean = false
+        isCelsius: Boolean = true
     ): String {
         return if(isCelsius) (temp - 273.15).toInt().toString() + "°"
         else kelvinToFahrenheit(temp).toInt().toString() + "°"
@@ -46,6 +47,6 @@ data class DisplayHoursDataModel(
     fun getDayTimeFormat(): String = TimeUtil.formatDateShort(dateTimeTxt)
 
     fun isDayTime(): Boolean {
-        return dateTime >= sunriseRaw
+        return dateTime >= sunriseDateTime && dateTime < sunsetDateTime
     }
 }

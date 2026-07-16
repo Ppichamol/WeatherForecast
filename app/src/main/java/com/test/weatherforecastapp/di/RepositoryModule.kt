@@ -16,7 +16,7 @@ import javax.inject.Singleton
 object RepositoryModule {
     @Singleton
     @Provides
-    fun provideHomeRepository(
+    fun provideWeatherRepository(
         @IODispatcher dispatcher: CoroutineDispatcher,
         apiService: APIService,
     ): WeatherForecastRepository {
